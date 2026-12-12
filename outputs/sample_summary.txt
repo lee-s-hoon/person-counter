@@ -1,0 +1,10 @@
+원본 이미지: samples/sample.jpg
+신뢰도 임계값: 0.7
+탐지된 총 인원 수: 5명
+평균 신뢰도: 0.9963
+--- 상세 내역 ---
+- Person #1: confidence=0.9977, bbox=[774.3, 121.6, 999.8, 743.6]
+- Person #2: confidence=0.9968, bbox=[202.1, 124.6, 416.4, 742.5]
+- Person #3: confidence=0.9979, bbox=[9.9, 105.0, 240.3, 742.7]
+- Person #4: confidence=0.9983, bbox=[382.1, 116.8, 638.3, 743.3]
+- Person #5: confidence=0.991, bbox=[578.5, 148.5, 808.4, 741.5]
